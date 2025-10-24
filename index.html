@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Redes Sociales Animadas</title>
+
+  <style>
+    body {
+      background-color: #212121;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: system-ui, sans-serif;
+    }
+    .social-container {
+      display: flex;
+      width: auto;
+      height: 70px;
+      gap: 6px;
+    }
+    .icon-btn {
+      flex: 1;
+      width: 70px;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      text-decoration: none;
+      color: white;
+      transition: background 0.35s, transform 0.3s;
+    }
+
+    .icon-btn svg {
+      width: 60%;
+      height: 60%;
+      pointer-events: none;
+      user-select: none;
+      transition: transform 0.25s;
+    }
+    .icon-insta:hover {
+      background: linear-gradient(45deg, #f09433, #dc2743, #cc2366, #bc1888);
+      animation: pop 0.4s ease-in-out;
+    }
+
+    .icon-x:hover {
+      background-color: #00acee;
+      animation: pop 0.4s ease-in-out;
+    }
+
+    .icon-discord:hover {
+      background-color: #5865f2;
+      animation: pop 0.4s ease-in-out;
+    }
+
+    .icon-whatsapp:hover {
+      background-color: #25d366;
+      animation: pop 0.4s ease-in-out;
+    }
+
+    .icon-facebook:hover {
+      background-color: #1877f2;
+      animation: pop 0.4s ease-in-out;
+    }
+
+    .icon-youtube:hover {
+      background-color: #ff0000;
+      animation: pop 0.4s ease-in-out;
+    }
+
+    .icon-tiktok:hover {
+      background: black;
+      animation: pop 0.4s ease-in-out;
+    }
+    @keyframes pop {
+      40% { transform: scale(1.35); }
+      60% { transform: scale(0.85); }
+      80% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="social-container">
+    <!-- Instagram -->
+    <a  class="icon-btn icon-insta" target="_blank" aria-label="Instagram">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+        <path
+          d="M8 0c-2.17 0-2.44.01-3.29.05-.85.04-1.43.17-1.94.37-.52.2-.97.48-1.42.92A3.93 3.93 0 0 0 .42 2.76c-.2.51-.35 1.09-.37 1.94C.01 5.56 0 5.83 0 8c0 2.17.01 2.44.05 3.3.04.85.17 1.43.37 1.94.2.52.48.97.92 1.42.45.44.9.72 1.42.92.51.2 1.09.33 1.94.37C5.56 15.99 5.83 16 8 16s2.44-.01 3.3-.05c.85-.04 1.43-.17 1.94-.37.52-.2.97-.48 1.42-.92.45-.45.72-.9.92-1.42.2-.51.33-1.09.37-1.94C15.99 10.44 16 10.17 16 8s-.01-2.44-.05-3.3c-.04-.85-.17-1.43-.37-1.94a3.92 3.92 0 0 0-.92-1.42A3.91 3.91 0 0 0 13.24.42c-.51-.2-1.09-.33-1.94-.37C10.44.01 10.17 0 8 0zM8 1.44c2.14 0 2.39.01 3.23.05.78.03 1.2.16 1.48.27.37.15.64.32.92.6.28.28.45.55.6.92.11.28.24.7.27 1.48.04.84.05 1.1.05 3.23s-.01 2.39-.05 3.23c-.03.78-.16 1.2-.27 1.48a2.47 2.47 0 0 1-.6.92 2.47 2.47 0 0 1-.92.6c-.28.11-.7.24-1.48.27-.84.04-1.1.05-3.23.05s-2.39-.01-3.23-.05c-.78-.03-1.2-.16-1.48-.27a2.48 2.48 0 0 1-.92-.6 2.48 2.48 0 0 1-.6-.92c-.11-.28-.24-.7-.27-1.48C1.45 10.39 1.44 10.13 1.44 8c0-2.13.01-2.39.05-3.23.03-.78.16-1.2.27-1.48.15-.37.32-.64.6-.92.28-.28.55-.45.92-.6.28-.11.7-.24 1.48-.27.84-.03 1.1-.05 3.23-.05zM11.99 2.77a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zM8 4.24a3.76 3.76 0 1 0 0 7.52 3.76 3.76 0 0 0 0-7.52zm0 6.1a2.34 2.34 0 1 1 0-4.68 2.34 2.34 0 0 1 0 4.68z" />
+      </svg>
+    </a>
+
+    <!-- Twitter/X -->
+    <a href="https://twitter.com" class="icon-btn icon-x" target="_blank" aria-label="Twitter">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+        <path
+          d="M5.03 15c6.04 0 9.34-5 9.34-9.33v-.42A6.68 6.68 0 0 0 16 3.54a6.66 6.66 0 0 1-1.89.52 3.3 3.3 0 0 0 1.45-1.82 6.53 6.53 0 0 1-2.09.79A3.29 3.29 0 0 0 7.88 6.03 9.32 9.32 0 0 1 1.11 2.6 3.29 3.29 0 0 0 2.13 7a3.3 3.3 0 0 1-1.48-.41v.04a3.29 3.29 0 0 0 2.63 3.22 3.27 3.27 0 0 1-.87.12c-.2 0-.41-.02-.61-.06a3.28 3.28 0 0 0 3.07 2.28A6.58 6.58 0 0 1 .78 13.58a6.3 6.3 0 0 1-.78-.05A9.34 9.34 0 0 0 5.03 15z" />
+      </svg>
+    </a>
+
+    <!-- Discord -->
+    <a href="https://discord.com" class="icon-btn icon-discord" target="_blank" aria-label="Discord">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+        <path
+          d="M13.55 2.9a13.2 13.2 0 0 0-3.26-1.01.05.05 0 0 0-.05.02 9.2 9.2 0 0 0-.4.83 12.2 12.2 0 0 0-3.66 0 8.25 8.25 0 0 0-.41-.83.05.05 0 0 0-.05-.02 13.23 13.23 0 0 0-3.26 1.01C.36 6.02-.21 9.05.07 12.03v.03a13.3 13.3 0 0 0 4 2.02 9.77 9.77 0 0 0 .87-1.33 8.87 8.87 0 0 1-1.25-.6l.25-.2c2.62 1.2 5.45 1.2 8.04 0l.25.2a8.25 8.25 0 0 1-1.25.59c.29.46.57.9.87 1.33a13.23 13.23 0 0 0 4-2.02c.33-3.46-.56-6.45-2.36-9.11ZM5.35 10.21c-.79 0-1.44-.72-1.44-1.61s.65-1.61 1.44-1.61c.8 0 1.45.73 1.44 1.61 0 .89-.64 1.61-1.44 1.61Zm5.32 0c-.79 0-1.44-.72-1.44-1.61s.65-1.61 1.44-1.61c.8 0 1.45.73 1.44 1.61 0 .89-.64 1.61-1.44 1.61Z" />
+      </svg>
+    </a>
+
+    <!-- WhatsApp -->
+    <a href="https://whatsapp.com" class="icon-btn icon-whatsapp" target="_blank" aria-label="WhatsApp">
+      <svg viewBox="0 0 16 16" class="bi bi-whatsapp" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg" style="color: white"> <path fill="white" d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"></path> </svg>
+    </a>
+
+    <!-- Facebook -->
+    <a href="https://facebook.com" class="icon-btn icon-facebook" target="_blank" aria-label="Facebook">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+        <path
+          d="M8.94 16V8.7h2.45l.37-2.86H8.94V4.07c0-.83.23-1.4 1.43-1.4h1.53V.11A20 20 0 0 0 9.54 0C7.34 0 5.84 1.32 5.84 3.74v2.1H3.4v2.86h2.44V16h3.1Z" />
+      </svg>
+    </a>
+
+    <!-- YouTube -->
+<a href="https://youtube.com" class="icon-btn icon-youtube" target="_blank" aria-label="YouTube">
+  <svg xmlns="http://www.w3.org/2000/svg" height="32" width="32" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#ffffff" d="M581.7 188.1C575.5 164.4 556.9 145.8 533.4 139.5C490.9 128 320.1 128 320.1 128C320.1 128 149.3 128 106.7 139.5C83.2 145.8 64.7 164.4 58.4 188.1C47 231 47 320.4 47 320.4C47 320.4 47 409.8 58.4 452.7C64.7 476.3 83.2 494.2 106.7 500.5C149.3 512 320.1 512 320.1 512C320.1 512 490.9 512 533.5 500.5C557 494.2 575.5 476.3 581.8 452.7C593.2 409.8 593.2 320.4 593.2 320.4C593.2 320.4 593.2 231 581.8 188.1zM264.2 401.6L264.2 239.2L406.9 320.4L264.2 401.6z"/></svg>
+</a>
+
+
+    <!-- TikTok -->
+    <a href="https://tiktok.com" class="icon-btn icon-tiktok" target="_blank" aria-label="TikTok">
+      <svg xmlns="http://www.w3.org/2000/svg" height="32" width="32" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#ffffff" d="M544.5 273.9C500.5 274 457.5 260.3 421.7 234.7L421.7 413.4C421.7 446.5 411.6 478.8 392.7 506C373.8 533.2 347.1 554 316.1 565.6C285.1 577.2 251.3 579.1 219.2 570.9C187.1 562.7 158.3 545 136.5 520.1C114.7 495.2 101.2 464.1 97.5 431.2C93.8 398.3 100.4 365.1 116.1 336C131.8 306.9 156.1 283.3 185.7 268.3C215.3 253.3 248.6 247.8 281.4 252.3L281.4 342.2C266.4 337.5 250.3 337.6 235.4 342.6C220.5 347.6 207.5 357.2 198.4 369.9C189.3 382.6 184.4 398 184.5 413.8C184.6 429.6 189.7 444.8 199 457.5C208.3 470.2 221.4 479.6 236.4 484.4C251.4 489.2 267.5 489.2 282.4 484.3C297.3 479.4 310.4 469.9 319.6 457.2C328.8 444.5 333.8 429.1 333.8 413.4L333.8 64L421.8 64C421.7 71.4 422.4 78.9 423.7 86.2C426.8 102.5 433.1 118.1 442.4 131.9C451.7 145.7 463.7 157.5 477.6 166.5C497.5 179.6 520.8 186.6 544.6 186.6L544.6 274z"/></svg>
+    </a>
+  </div>
+</body>
+</html>
